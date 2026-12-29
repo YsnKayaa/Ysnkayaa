@@ -128,10 +128,7 @@ const yasin = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YsnKayaa&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YsnKayaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=YsnKayaa&theme=tokyonight&hide_border=true" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=YsnKayaa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
